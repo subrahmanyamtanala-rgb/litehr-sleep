@@ -3,7 +3,7 @@
 Code, result files and analysis scripts for the article
 
 > S. Tanala, **"Lightweight Sleep Staging from Heart Rate: Transfer from Clinical ECG to
-> PPG-Derived Smartwatch Data"** (manuscript under review).
+> Smartwatch-Exported Heart Rate"** (manuscript under review).
 
 A sleep-staging network with 18,876 parameters (69,144 multiply–accumulates per 30-s
 epoch) that classifies wake / light / deep / REM from heart rate alone. It is trained
@@ -48,6 +48,7 @@ python scripts/validate_rpeaks.py --mitdb <MITDB> --out results_rev/rpeaks_mitdb
 python scripts/validate_rpeaks.py --hmc <HMC> --n_hmc 20 --out results_rev/rpeaks_hmc.json
 python scripts/run_revision.py   --cache cache/ --out results_rev/
 python scripts/analyse_revision.py --cache cache/ --res results_rev/ --tex tables/ --fig figures/
+python scripts/posthoc_v4.py --res results_rev/ --tex tables/   # participant-balanced kappa, combined configuration, selection checks
 ```
 `run_revision.py` trains 63 models plus 3 baseline fits (about half a day on one CPU
 core) and is resumable. `prepare_data.py` writes `cache/split.json`; the split used in
