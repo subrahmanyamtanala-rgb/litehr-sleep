@@ -28,7 +28,7 @@ All configurations, baselines and corrections are in `paper_tables/` and `result
 |---|---|---|
 | HMC sleep staging database | 1.1 | training source (ECG) |
 | Walch, sleep-accel | 1.0.0 | target (Apple Watch HR, PSG labels) |
-| BIDSleep | see article | target (Apple Watch HR, Dreem 2 EEG labels, `expert_label`) |
+| BIDSleep | 1.0.1 | target (Apple Watch HR, Dreem 2 EEG labels, `expert_label`) |
 | MIT-BIH Arrhythmia Database | 1.0.0 | R-peak detector validation |
 
 ## Install

@@ -9,7 +9,7 @@ manuscript reads them on the next `pdflatex` run.
 |---|---|---|
 | HMC sleep staging | 1.1 (all 151 recordings, ~ several GB) | `/data/hmc-sleep-staging/1.1` |
 | Walch sleep-accel | 1.0.0 | `/data/sleep-accel` |
-| BIDSleep | note which one you have: 1.0.0 or 1.0.1 | `/data/bidsleep-dataset/<version>` |
+| BIDSleep | 1.0.1 (used in the article) | `/data/bidsleep-dataset/<version>` |
 | MIT-BIH Arrhythmia (for R-peak validation) | 1.0.0 | `/data/mitdb` |
 
 Use **all 151 HMC recordings**. The v2 run used a partial cache (only 12 test
