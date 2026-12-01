@@ -4,6 +4,11 @@ title: "LiteHR-Sleep: code and results for lightweight sleep staging from heart 
 version: 1.0.0
 date-released: 2026-12-02
 license: MIT
+doi: "10.5281/zenodo.24728992"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24728992"
+    description: "Zenodo archive of release v1.0.0"
 repository-code: "https://github.com/subrahmanyamtanala-rgb/litehr-sleep"
 authors:
   - family-names: Tanala

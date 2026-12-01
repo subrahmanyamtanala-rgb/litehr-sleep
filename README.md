@@ -12,7 +12,7 @@ target data, to Apple Watch heart rate from the Walch and BIDSleep datasets. The
 repository contains everything needed to regenerate every table and figure in the
 article from the public datasets.
 
-**Archived version:** Zenodo DOI to be added after the first release.
+**Archived version:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24728992.svg)](https://doi.org/10.5281/zenodo.24728992) — release v1.0.0, DOI [10.5281/zenodo.24728992](https://doi.org/10.5281/zenodo.24728992)
 
 ## Main results (5 seeds, 95 % participant-bootstrap CI)
 
@@ -76,7 +76,9 @@ Trained checkpoints are not included; they are re-created by `run_revision.py`.
 
 ## Citation
 
-Please cite the article and this software archive (see `CITATION.cff`).
+Please cite the article and this software archive (see `CITATION.cff`):
+
+> Tanala, S. (2026). *LiteHR-Sleep: code and results for lightweight sleep staging from heart rate, transferred from clinical ECG to PPG-derived smartwatch data* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24728992
 
 ## License
 
