@@ -1,0 +1,15 @@
+{
+  "title": "LiteHR-Sleep: code and results for lightweight sleep staging from heart rate, transferred from clinical ECG to PPG-derived smartwatch data",
+  "upload_type": "software",
+  "description": "Python code, per-night predictions and analysis scripts for the article \"Lightweight Sleep Staging from Heart Rate: Transfer from Clinical ECG to PPG-Derived Smartwatch Data\". It contains a device-agnostic heart-rate representation, consumer-stream augmentation, an 18,876-parameter temporal convolutional sleep-staging network, ECG R-peak detection and its validation on MIT-BIH, the multi-seed experiment runner (ablations of the validity mask, augmentation components, normalisation, loss weighting, feature-based and HMM baselines, post-hoc prior correction, few-shot recalibration, simulated int8), participant-level cluster-bootstrap statistics, and the scripts that regenerate every table and figure from the open HMC, Walch and BIDSleep datasets on PhysioNet. Datasets are not redistributed.",
+  "creators": [
+    {
+      "name": "Tanala, Subrahmanyam",
+      "affiliation": "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India",
+      "orcid": "0009-0003-7760-0522"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["sleep staging", "heart rate", "photoplethysmography", "smartwatch", "ECG", "domain shift", "data augmentation", "lightweight deep learning", "temporal convolutional network"],
+  "access_right": "open"
+}

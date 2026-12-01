@@ -1,0 +1,2235 @@
+{
+ "HMC": {
+  "dataset": "HMC",
+  "found": 151,
+  "included": 149,
+  "excluded": 2,
+  "exclusion_reasons": {
+   "< 2 h scorable epochs": 2
+  },
+  "subjects": 149,
+  "nights_per_subject_max": 1,
+  "epochs_scored_labels": 135560,
+  "epochs_scored_used": 135036,
+  "valid_frac_median": 0.9989583492279053,
+  "beats_detected": 4415159,
+  "beats_rejected": 101429,
+  "beats_rejected_pct": 2.2972898597762845,
+  "beats_rejected_pct_per_night_median": 0.7512904359106019,
+  "records": [
+   {
+    "id": "SN001",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN002",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN003",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN004",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN005",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN006",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN007",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN008",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN009",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN010",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN011",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN012",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN013",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN015",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN016",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN017",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN018",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN019",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN020",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN021",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN022",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN023",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN024",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN025",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN026",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN027",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN028",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN029",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN030",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN031",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN032",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN033",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN034",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN035",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN036",
+    "status": "excluded",
+    "reason": "< 2 h scorable epochs"
+   },
+   {
+    "id": "SN037",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN038",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN039",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN040",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN041",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN042",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN043",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN044",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN045",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN046",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN047",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN048",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN049",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN050",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN051",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN052",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN053",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN054",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN055",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN056",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN057",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN058",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN059",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN060",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN061",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN062",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN063",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN065",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN066",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN067",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN068",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN069",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN070",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN071",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN072",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN073",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN074",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN075",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN076",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN077",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN078",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN079",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN080",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN081",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN082",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN083",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN084",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN085",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN086",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN087",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN088",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN089",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN090",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN091",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN092",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN093",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN094",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN095",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN096",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN097",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN098",
+    "status": "excluded",
+    "reason": "< 2 h scorable epochs"
+   },
+   {
+    "id": "SN099",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN100",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN101",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN102",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN103",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN104",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN105",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN106",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN107",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN108",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN109",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN110",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN111",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN112",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN113",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN114",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN115",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN116",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN117",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN118",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN119",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN120",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN121",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN122",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN123",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN124",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN125",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN126",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN127",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN128",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN129",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN130",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN131",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN132",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN133",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN134",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN136",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN137",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN138",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN139",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN140",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN141",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN142",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN143",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN144",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN145",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN146",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN147",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN148",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN149",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN150",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN151",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN152",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN153",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "SN154",
+    "status": "included",
+    "reason": ""
+   }
+  ],
+  "split_counts": {
+   "train": 104,
+   "val": 15,
+   "test": 30
+  }
+ },
+ "Walch": {
+  "dataset": "Walch",
+  "found": 31,
+  "included": 30,
+  "excluded": 1,
+  "exclusion_reasons": {
+   "< 2 h scorable epochs": 1
+  },
+  "subjects": 30,
+  "nights_per_subject_max": 1,
+  "epochs_scored_labels": 25828,
+  "epochs_scored_used": 25687,
+  "valid_frac_median": 0.9992250204086304,
+  "records": [
+   {
+    "id": "1066528",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "1360686",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "1449548",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "1455390",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "1818471",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "2598705",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "2638030",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "3509524",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "3997827",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "4018081",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "4314139",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "4426783",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "46343",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "5132496",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "5383425",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "5498603",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "5797046",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "6220552",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "759667",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "7749105",
+    "status": "excluded",
+    "reason": "< 2 h scorable epochs"
+   },
+   {
+    "id": "781756",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8000685",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8173033",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8258170",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "844359",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8530312",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8686948",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "8692923",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "9106476",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "9618981",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "9961348",
+    "status": "included",
+    "reason": ""
+   }
+  ]
+ },
+ "BIDSleep": {
+  "dataset": "BIDSleep",
+  "found": 253,
+  "included": 253,
+  "excluded": 0,
+  "exclusion_reasons": {},
+  "subjects": 47,
+  "nights_per_subject_max": 7,
+  "epochs_scored_labels": 215914,
+  "epochs_scored_used": 209948,
+  "valid_frac_median": 0.9902099370956421,
+  "label_keys": {
+   "expert_label": 253
+  },
+  "records": [
+   {
+    "id": "Bidslab00_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab00_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab01_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab01_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab01_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab01_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab01_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab02_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab06_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab06_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab06_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab06_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab07_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab08_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab09_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab09_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab09_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab09_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab09_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab10_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab11_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab11_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab11_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab11_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab11_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab13_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab14_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab15_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab15_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab15_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab16_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab17_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab18_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab19_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab20_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab20_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab20_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab20_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab20_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab22_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab30_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab31_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab32_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab34_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab34_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab34_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab34_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab34_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab35_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab36_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab38_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab38_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab38_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab39_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab39_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab39_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab39_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab40_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab41_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab42_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab42_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab42_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab42_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab42_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab43_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab43_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab43_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab43_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab43_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab44_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab45_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab47_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab47_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab47_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab47_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab47_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab49_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab49_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab49_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab50_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab50_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab50_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab50_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab51_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab51_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab51_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab51_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab52_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab53_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab53_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab53_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab53_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab55_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab55_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab55_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab55_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab56_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab56_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab56_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab56_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab56_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_6",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab60_7",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab62_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab62_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab62_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab62_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab62_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab63_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab63_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab63_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab64_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab64_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab64_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab64_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab64_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab65_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab65_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab65_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab65_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab66_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab66_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab66_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab66_4",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab66_5",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab68_1",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab68_2",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab68_3",
+    "status": "included",
+    "reason": ""
+   },
+   {
+    "id": "Bidslab68_4",
+    "status": "included",
+    "reason": ""
+   }
+  ]
+ }
+}

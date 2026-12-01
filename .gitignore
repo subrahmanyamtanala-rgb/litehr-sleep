@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache/*.npz
+cache_syn/
+rev_syn/
+results_rev/
+models/
+*.log

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the software archive and the associated article."
+title: "LiteHR-Sleep: code and results for lightweight sleep staging from heart rate, transferred from clinical ECG to PPG-derived smartwatch data"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/subrahmanyamtanala-rgb/litehr-sleep"
+authors:
+  - family-names: Tanala
+    given-names: Subrahmanyam
+    orcid: "https://orcid.org/0009-0003-7760-0522"
+    affiliation: "Department of Electrical and Electronics Engineering, Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
+keywords:
+  - sleep staging
+  - heart rate
+  - photoplethysmography
+  - smartwatch
+  - domain shift
+  - data augmentation
+  - lightweight deep learning

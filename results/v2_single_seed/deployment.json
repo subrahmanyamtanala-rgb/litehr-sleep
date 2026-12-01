@@ -1,0 +1,7 @@
+{
+ "params": 18876,
+ "fp32_state_dict_bytes": 98781,
+ "int8_weight_bytes": 19032,
+ "macs_per_epoch": 69144,
+ "cpu_latency_ms_full_night_1thread": 31.745230000160518
+}

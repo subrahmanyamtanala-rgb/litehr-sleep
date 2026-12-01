@@ -1,0 +1,22 @@
+Encoder stem & conv k5, 2$\to$16 & 16$\times$60 & 160 & 9{,}600 \\
+Encoder b1 dw & depthwise k5, s2, 16$\to$16 & 16$\times$30 & 80 & 2{,}400 \\
+Encoder b1 pw & pointwise k1, 16$\to$24 & 24$\times$30 & 384 & 11{,}520 \\
+Encoder b2 dw & depthwise k5, s2, 24$\to$24 & 24$\times$15 & 120 & 1{,}800 \\
+Encoder b2 pw & pointwise k1, 24$\to$32 & 32$\times$15 & 768 & 11{,}520 \\
+Encoder b3 dw & depthwise k3, 32$\to$32 & 32$\times$15 & 96 & 1{,}440 \\
+Encoder b3 pw & pointwise k1, 32$\to$32 & 32$\times$15 & 1{,}024 & 15{,}360 \\
+Projection & pointwise k1, 64$\to$48 & 48 per epoch & 3{,}120 & 3{,}072 \\
+TCN block 0 dw & depthwise k3, 48$\to$48 & 48 per epoch & 144 & 144 \\
+TCN block 0 pw & pointwise k1, 48$\to$48 & 48 per epoch & 2{,}304 & 2{,}304 \\
+TCN block 1 dw & depthwise k3, d2, 48$\to$48 & 48 per epoch & 144 & 144 \\
+TCN block 1 pw & pointwise k1, 48$\to$48 & 48 per epoch & 2{,}304 & 2{,}304 \\
+TCN block 2 dw & depthwise k3, d4, 48$\to$48 & 48 per epoch & 144 & 144 \\
+TCN block 2 pw & pointwise k1, 48$\to$48 & 48 per epoch & 2{,}304 & 2{,}304 \\
+TCN block 3 dw & depthwise k3, d8, 48$\to$48 & 48 per epoch & 144 & 144 \\
+TCN block 3 pw & pointwise k1, 48$\to$48 & 48 per epoch & 2{,}304 & 2{,}304 \\
+TCN block 4 dw & depthwise k3, d16, 48$\to$48 & 48 per epoch & 144 & 144 \\
+TCN block 4 pw & pointwise k1, 48$\to$48 & 48 per epoch & 2{,}304 & 2{,}304 \\
+Head & pointwise k1, 48$\to$4 & 4 per epoch & 196 & 192 \\
+BatchNorm (all layers) & affine $\gamma$, $\beta$ & -- & 688 & -- \\
+\midrule
+Total & & & 18{,}876 & 69{,}144 \\
